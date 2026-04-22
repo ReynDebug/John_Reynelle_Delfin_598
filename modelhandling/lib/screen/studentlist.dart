@@ -34,8 +34,8 @@ class _StudentlistState extends State<Studentlist> {
 
   @override
   void initState() {
-    loadStudents();
     super.initState();
+    loadStudents();
   }
 
   @override
